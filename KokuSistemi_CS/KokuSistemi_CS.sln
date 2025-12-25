@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KokuSistemi_CS", "KokuSistemi_CS.csproj", "{D50625D5-2874-4213-810A-4216347A67FE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D50625D5-2874-4213-810A-4216347A67FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D50625D5-2874-4213-810A-4216347A67FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D50625D5-2874-4213-810A-4216347A67FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D50625D5-2874-4213-810A-4216347A67FE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CE68EAA1-B7F5-4681-A40E-BA9BDDFA86CB}
+	EndGlobalSection
+EndGlobal
